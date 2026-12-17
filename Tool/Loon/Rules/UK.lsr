@@ -320,6 +320,7 @@ DOMAIN-SUFFIX,stripe.com
 # LemFi
 # Source: https://lemfi.com/
 DOMAIN-SUFFIX,lemfi.com
+DOMAIN-SUFFIX,lemfi.cloud
 
 # Nala
 DOMAIN-SUFFIX,nala-api.com
