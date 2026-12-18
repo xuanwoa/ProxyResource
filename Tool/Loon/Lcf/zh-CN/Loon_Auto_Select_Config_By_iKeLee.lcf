@@ -130,9 +130,9 @@ bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12
 韩国手动策略=select, 韩国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
 # 新国手动策略=select, 新国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
 美国手动策略=select, 美国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-# 以下国家手动策略不常用，暂时注释保留
+澳大利亚手动策略=select, 澳大利亚全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/AU.png
+# 以下未启用国家手动策略，暂时注释保留
 # 加拿大手动策略=select, 加拿大全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/CA.png
-# 澳大利亚手动策略=select, 澳大利亚全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/AU.png
 英国手动策略=select, 英国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/UK.png
 德国手动策略=select, 德国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/DE.png
 # 法国手动策略=select, 法国全部节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/FR.png
@@ -167,10 +167,10 @@ https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/UK.
 # https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/XHS.lsr, policy=英国手动策略, tag=XHS, enabled=true
 https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/DE.lsr, policy=德国手动策略, tag=DE, enabled=true
 https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/US.lsr, policy=美国手动策略, tag=US, enabled=true
+https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/AU.lsr, policy=澳大利亚手动策略, tag=AU, enabled=true
 https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/HK.lsr, policy=DIRECT, tag=HK, enabled=true
 # WLOC 已于 2026-11-04 被苹果证书固定封死, 本行于 2026-11-06 注释停用
 # https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/WLOC.lsr, policy=全节点手动策略, tag=WLOC, enabled=true
-https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/Bybit.lsr, policy=韩国手动策略, tag=Bybit, enabled=true
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]

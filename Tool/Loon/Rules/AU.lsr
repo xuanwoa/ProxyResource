@@ -1,0 +1,11 @@
+# NAME: AU
+# AUTHOR: xuanwoa
+# REPO: https://github.com/xuanwoa/ProxyResource
+# UPDATED: 2026-12-18
+# DESCRIPTION: Bybit services routed through 澳大利亚手动策略 from the main Loon config.
+# NOTE: Keep first-party service domains small and exact.
+
+# Bybit
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybitx.global
