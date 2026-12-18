@@ -1,0 +1,8 @@
+# NAME: Bybit
+# AUTHOR: xuanwoa
+# REPO: https://github.com/xuanwoa/ProxyResource
+# UPDATED: 2026-12-18
+# DESCRIPTION: Bybit auxiliary domain retained through 韩国手动策略 from the main Loon config.
+
+# Bybit auxiliary domain
+DOMAIN-SUFFIX,bybitx.global
