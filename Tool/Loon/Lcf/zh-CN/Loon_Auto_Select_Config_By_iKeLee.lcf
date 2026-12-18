@@ -171,7 +171,6 @@ https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/AU.
 https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/HK.lsr, policy=DIRECT, tag=HK, enabled=true
 # WLOC 已于 2026-11-04 被苹果证书固定封死, 本行于 2026-11-06 注释停用
 # https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/WLOC.lsr, policy=全节点手动策略, tag=WLOC, enabled=true
-https://raw.githubusercontent.com/xuanwoa/ProxyResource/main/Tool/Loon/Rules/Bybit.lsr, policy=韩国手动策略, tag=Bybit, enabled=true
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
